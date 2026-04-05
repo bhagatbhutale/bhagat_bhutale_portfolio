@@ -6,6 +6,7 @@ import SectionHeading from "./SectionHeading";
 import speedmindImg from "@/assets/project-speedmind.jpg";
 import diaryflowImg from "@/assets/project-diaryflow.jpg";
 import trackerImg from "@/assets/project-tracker.jpg";
+import studentRegisteration from "@/assets/StudentRegistseration.png"
 
 const projects = [
   {
@@ -113,6 +114,18 @@ const projects = [
     image: "contactForm.png",
     demo: "https://contactformb2.netlify.app",
     github: "https://github.com/bhagatbhutale/ContactForm_in_React",
+  },
+  {
+    id: 7,
+    title: "Student Registration",
+    category: "frontend",
+    desc: "Student Registration In React",
+    fullDesc: "no",
+    features: ["Student data save in Local Storage Used"],
+    tech: ["React", "Tailwind"],
+    image:studentRegisteration,
+    demo: "https://registrationpageb1.netlify.app/",
+    github: "/",
   },
 ];
 

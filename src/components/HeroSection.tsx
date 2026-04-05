@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, ArrowDown, FileDown } from "lucide-react";
 import profileImg from "@/assets/profile.jpg";
+import TextType from "./TextType";
 
 const HeroSection = () => {
   return (
@@ -26,12 +27,29 @@ const HeroSection = () => {
             <p className="text-sm font-medium text-primary mb-3 tracking-wider uppercase">
               Full Stack Developer
             </p>
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-4">
-              Hi, I'm <span className="gradient-text">Bhagat Bhutale</span>
+            <h1 className="text-3xl md:text-6xl lg:text-7xl font-bold leading-tight mb-4">
+              Hi, I'm <span className="gradient-text"> Bhagat Bhutale</span>
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground max-w-lg mb-8">
+            {/* <p className="text-3xl md:text-xl lg:text-5xl lg:leading-[1.4]  mb-8">
               I build a Full stack Web Application Using MERN stack Technology.
-            </p>
+            </p> */}
+
+            <div className=" text-2xl md:text-4xl lg:text-6xl mb-5 font-semibold lg:leading=[1.5]">
+              <TextType
+                text={[
+                  "I am a Full Stack Web Developer",
+                  "MERN stack developer crafting scalable solutions",
+                  "I Build End to End Full Stack WebApp",
+                  "Creating fast, responsive & user-friendly Websites",
+                ]}
+                typingSpeed={100}
+                pauseDuration={1500}
+                showCursor
+                cursorCharacter=".."
+                deletingSpeed={50}
+                cursorBlinkDuration={0.5}
+              />
+            </div>
 
             <div className="flex flex-wrap gap-4 justify-center md:justify-start mb-8">
               <a
